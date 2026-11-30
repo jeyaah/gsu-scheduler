@@ -1,0 +1,13 @@
+﻿ID,Topic,Problem
+C1,Timetable,Choose and arrange 5 of 8 subjects in 5 time slots. How many timetables?
+C2,Committee,Choose a committee of 4 from 12 students.
+C3,Committee with condition,"From 7 BSCS and 5 BSIT students, choose a committee of 4 with at least 2 BSCS students."
+C4,Seating (row),Seat 6 students in a row of 6 chairs.
+C5,Seating (circle),Seat 6 students around a circular table (rotations count as the same).
+C6,Seating with condition,Seat 6 students in a row if two particular students must sit next to each other.
+C7,"Room codes, repeats allowed","Codes of 3 letters (A–Z) followed by 2 digits (0–9), repeats allowed."
+C8,"Room codes, no repeats","Same codes as C7, but no letter and no digit may repeat."
+C9,Arranging letters,Distinct arrangements of the letters in the word SCHEDULE.
+C10,Inclusion-exclusion,"60 students: 35 in Programming Club (A), 28 in Math Club (B), 20 in Robotics Club (C); A∩B = 12, A∩C = 9, B∩C = 7, A∩B∩C = 4. How many belong to at least one club? How many to none?"
+C11,Binomial theorem,Find the coefficient of x³y⁴ in (x + y)⁷.
+C12,Pascal’s triangle,"Generate row 10 of Pascal’s triangle (the row that begins 1, 10, ...)."
