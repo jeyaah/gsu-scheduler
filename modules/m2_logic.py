@@ -173,7 +173,7 @@ def classify(results):
 def check_rule(rule_id, statement, meaning="", show_table=True):
     """Parse one rule, print its truth table, and return its classification."""
     tree = Parser(tokenize(statement)).parse()
-    columns = subformulas(tree)         # the last one is the whole rule
+    columns = subformulas(tree) or [tree]   # last one is the whole rule (a lone variable has no sub-statements)
     labels = [to_text(c) for c in columns]
 
     print(f"\n--- {rule_id}: {statement} ---")
