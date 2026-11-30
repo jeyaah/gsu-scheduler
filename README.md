@@ -132,8 +132,6 @@ Verification: no conflicting pair shares a slot -> True
 
 ## References
 
-_(Add every source your group used, in a consistent format, and match them to the technical paper.)_
-
 1. Rosen, K. H. *Discrete Mathematics and Its Applications.* McGraw-Hill.
 2. Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. *Introduction to Algorithms.* MIT Press.
 3. Python Software Foundation. Python documentation. https://docs.python.org/3/
