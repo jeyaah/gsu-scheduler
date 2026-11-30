@@ -1,16 +1,20 @@
 """GSU Smart Campus Scheduler - main menu."""
 from modules.m1_prereq import check_prereqs
+from modules.m2_logic import run_module2
 
 
 def main():
     while True:
         print("\n--- GSU Smart Campus Scheduler ---")
         print("1. Prerequisite Checker")
+        print("2. Logic Rule Validator")
         print("0. Exit")
         choice = input("Choose a module: ").strip()
         if choice == "1":
             check_prereqs("A1_prerequisites.csv")
             check_prereqs("A2_cycle_test.csv")
+        elif choice == "2":
+            run_module2()
         elif choice == "0":
             break
         else:
