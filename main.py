@@ -3,6 +3,7 @@ from modules.m1_prereq import check_prereqs
 from modules.m2_logic import run_module2
 from modules.m3_exam import run_module3
 from modules.m4_route import run_module4
+from modules.m5_counting import run_module5
 
 
 def main():
@@ -12,6 +13,7 @@ def main():
         print("2. Logic Rule Validator")
         print("3. Exam Scheduler")
         print("4. Route Finder")
+        print("5. Counting Calculator")
         print("0. Exit")
         choice = input("Choose a module: ").strip()
         if choice == "1":
@@ -23,6 +25,8 @@ def main():
             run_module3()
         elif choice == "4":
             run_module4()
+        elif choice == "5":
+            run_module5()
         elif choice == "0":
             break
         else:
