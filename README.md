@@ -2,18 +2,14 @@
 
 CS 11 – Discrete Structures 2 · Final Project · A.Y. 2026–2027, First Semester
 
-A Python program that applies logic, relations, counting, graphs and trees to
-scheduling and navigation problems at Guimaras State University. It reads the
-instructor's data from CSV files, computes every answer itself, and prints its
-working steps (formulas, truth tables, algorithm steps) together with the result.
-
 ## Group members
 
-| Name | Module(s) |
-|------|-----------|
-| _(write name)_ | _(e.g. Module 1)_ |
-| _(write name)_ | _(e.g. Module 2)_ |
-| _(write name)_ | _(...)_ |
+| Name | 
+|------|
+| Jeah Serra |
+| Claire Gajo |
+| Giana Faith Gaurana | 
+| Jaslee Ymalay | 
 
 ## Requirements
 
